@@ -19,11 +19,10 @@ Welcome to **MathsM8**. We are committed to protecting your privacy. This Privac
 ## 3. Third-Party Services
 Our app uses third-party services that may collect information used to identify you:
 
-* **Google Play Services:** Used for app functionality and updates.
 * **Firebase Authentication & Firestore:** Used to manage your account and sync your progress safely in the cloud.
 * **Google AdMob:** Our app displays advertisements. AdMob may use device identifiers to show personalized or non-personalized ads.
-* **Google Sign-In (OAuth):** Used to authenticate your identity via your Google Account.
-
+* **Apple/Google Sign-In (OAuth):** Used to authenticate your identity via your Apple/Google Account.
+* **Google Play Services (If Google Sign-In used):** Used for app functionality and updates.
 
 ## 4. How We Use Your Information
 * To provide and maintain the app’s functionality.
@@ -39,7 +38,7 @@ This app is designed for Grade 8 students.
 * **Note to Parents:** We encourage you to monitor your children's internet usage and app activity.
 
 ## 6. Your Data Rights
-* **Access & Deletion:** You can view your profile data inside the app. If you wish to delete your account and all associated progress data from our Firebase servers, please contact us at **floatingpoints.dev@gmail.com**.
+* **Access & Deletion:** You can view your profile data inside the app. If you wish to delete your account, you can do so within the settings menu of the app and all associated progress data from our Firebase servers, please contact us at **floatingpoints.dev@gmail.com**.
 * **Opt-out:** You can use the app without signing in ("Skip Login"), in which case no personal data is sent to our cloud servers (data remains local to your device only).
 
 ## 7. Security
